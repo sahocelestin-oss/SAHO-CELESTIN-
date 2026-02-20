@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NutriScan - Calorie Tracker",
+  "description": "Une application intelligente pour calculer les calories et les macronutriments à partir de photos ou de descriptions de repas utilisant l'IA Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
